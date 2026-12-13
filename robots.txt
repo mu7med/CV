@@ -23,4 +23,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://mu7med.org/sitemap.xml
+Sitemap: https://mu7med.biz/sitemap.xml

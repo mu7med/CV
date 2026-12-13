@@ -1,25 +1,27 @@
-# Mohammed Abdullah — DevOps Engineer | Agentic AI & AgentOps
+# Mohammed Abdullah — DevOps & Site Reliability Engineer | Agentic AI & AgentOps
 
-> Senior DevOps Engineer and Agentic AI / AgentOps practitioner based in Riyadh, Saudi Arabia, with 15+ years operating mission-critical enterprise infrastructure and production multi-agent systems.
+> Senior DevOps & Site Reliability Engineer and Agentic AI / AgentOps practitioner based in Riyadh, Saudi Arabia, with 15+ years operating enterprise infrastructure and building production multi-agent tooling.
 
 ## Summary
-I spent 15+ years running mission-critical enterprise infrastructure across Oracle, Cerner, and enterprise insurance DevOps in Riyadh—architecting Kubernetes clusters, Terraform platforms, and zero-downtime CI/CD pipelines. Today, I apply that same SRE rigor to build and operate autonomous agents, multi-provider LLM routing gateways, and Model Context Protocol (MCP) tooling in production daily. I build autonomous systems on top of production-grade infrastructure discipline — the part of AI projects that usually kills them.
+I am an infrastructure engineer with 15+ years running mission-critical enterprise systems across Oracle Health (Cerner), Injazat, and regulated insurance operations in Riyadh — recent years specializing in DevOps, SRE, and production Kubernetes (GKE, OKE, EKS). Alongside enterprise platform and release ownership, I build and operate multi-provider LLM routing gateways, Model Context Protocol (MCP) tooling, and agent observability systems in Python.
 
 ## Core Focus Areas
-- **Agentic AI & Orchestration**: MCP Server Architecture, Multi-Agent Workflows, LLM Gateways & Fallback Routing, Agentic Search / RAG, Tool Calling, Agent Observability, Python & Bash Automation.
-- **Cloud & Kubernetes**: AWS, Microsoft Azure, Oracle Cloud Infrastructure (OCI), Kubernetes (CKS, CKA, CKAD, KCNA), Helm, Docker, Cilium, Containerd.
-- **Infrastructure as Code & GitOps**: Terraform, Terragrunt, Ansible, ArgoCD, GitOps Workflows, Linux Administration.
-- **CI/CD & DevSecOps**: Azure DevOps, GitHub Actions, GitLab CI, Jenkins, RBAC/ABAC Governance, SonarQube, Trivy, HashiCorp Vault, DevSecOps Supply-Chain Security.
-- **Observability & SRE**: Prometheus (PCA), Grafana, ELK Stack, OpenTelemetry, SLOs & Incident Response.
+- **Agentic AI & Orchestration**: MCP Server Architecture, Multi-Agent Workflows, LLM Gateways & Fallback Routing, Agentic Search / RAG, Tool Calling, Agent Observability, Python & Bash Tooling.
+- **Cloud & Kubernetes**: Oracle Cloud Infrastructure (OCI Architect Pro, OCI DevOps Pro), Google Cloud (GKE), AWS (EKS, KMS; Certified Cloud Practitioner), Microsoft Azure (Azure DevOps; Azure Fundamentals); Kubernetes (CKS, CKA), Docker, Podman, Helm.
+- **Infrastructure as Code & GitOps**: Terraform, Ansible, Argo CD (GitOps Certified for Argo), Linux Administration (RHEL, Ubuntu), Windows Server.
+- **CI/CD & DevSecOps**: Azure DevOps Server, Jenkins, GitHub Actions, Oracle Cloud DevOps, Liquibase (Oracle Database schema automation), SonarQube (SAST), OWASP ZAP (DAST), Oracle Key Vault, AWS KMS, Palo Alto Firewalls, Network Hardening.
+- **Observability & SRE**: Prometheus (PCA), Grafana, Zabbix, SAS Viya Monitoring, Incident Response, Root-Cause Analysis (RCA), SLA Availability, Capacity Planning.
 
 ## Featured Agentic Systems
-1. **Multi-Provider LLM Gateway with Cost FinOps**: OpenAI-compatible gateway routing across 10+ model providers with health-probed fallback chains, complexity-aware escalation, and per-model token/cost accounting.
-2. **Autonomous Web-Intelligence Research Agent**: Tavily MCP-powered deep-research agent that discovers emerging tech, extracts structured telemetry, and maintains a machine-readable knowledge vault.
-3. **24/7 Telegram Monitoring & Alerting Agent**: Multi-channel monitoring (11 channels), scheduled sweeps, voice-note transcription (Arabic/English STT), and filtered alerting running continuously on edge hardware (Android/Termux).
-4. **Cross-Device Agent Fleet (A2A + MCP)**: Self-hosted multi-agent system coordinating agents across Termux, Windows, and WSL over agent-to-agent protocols with SSH/Tailscale fallbacks.
+1. **Multi-Provider LLM Gateway with Cost FinOps**: OpenAI-compatible gateway routing across 10+ model providers with health-probed fallback chains, complexity-aware escalation, and per-model token/cost accounting (`https://github.com/mu7med/llm-gateway`, paired with Prometheus/Grafana observability at `https://github.com/mu7med/agentops-observatory`).
+2. **Autonomous Web-Intelligence Research Agent** *(private / self-hosted)*: Tavily MCP-powered deep-research agent that discovers emerging tech, extracts structured telemetry, and maintains a machine-readable knowledge vault.
+3. **24/7 Telegram Monitoring & Alerting Agent** *(private / self-hosted)*: Multi-channel monitoring (11 channels), scheduled sweeps, voice-note transcription (Arabic/English STT), and filtered alerting running continuously on edge hardware (Android/Termux).
+4. **Cross-Device Agent Fleet (A2A + MCP)** *(private / self-hosted)*: Self-hosted multi-agent system coordinating agents across Termux, Windows, and WSL over agent-to-agent protocols with SSH/Tailscale fallbacks.
 
 ## Links & Contact
-- **Website**: https://mu7med.org/
+- **Website**: https://mu7med.biz/
+- **Resume (PDF)**: https://mu7med.biz/Resume.pdf
 - **GitHub**: https://github.com/mu7med
-- **LinkedIn**: https://www.linkedin.com/in/mohammed-abdullah-09498093/
+- **LinkedIn**: https://www.linkedin.com/in/mohammed--abdullah
+- **Email**: mu7med@outlook.com
 - **Location**: Riyadh, Saudi Arabia

@@ -188,7 +188,7 @@ test.describe('Theme Toggle', () => {
         await expect(page.locator('h1')).toHaveCount(1);
         await expect(page.locator('h1')).toHaveText('Mohammed Abdullah');
         await expect(page.locator('main#main-content')).toHaveCount(1);
-        await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', 'https://mu7med.org/');
+        await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', 'https://mu7med.biz/');
         await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', /index,\s*follow/);
 
         const jsonLdText = await page.locator('script[type="application/ld+json"]').textContent();
@@ -253,7 +253,7 @@ test.describe('Theme Toggle', () => {
         const oracleCard = page.locator('#card-oracle');
         await oracleCard.scrollIntoViewIfNeeded();
         await oracleCard.click();
-        await expect(page.locator('#preview-role')).toHaveText('Operations Engineer (Cloud & Infra)');
+        await expect(page.locator('#preview-role')).toHaveText('Operation/Apps Specialist');
     });
 });
 
